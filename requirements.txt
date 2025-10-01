@@ -1,0 +1,24 @@
+# Core
+pandas
+numpy
+scikit-learn
+
+# ML Models
+xgboost
+lightgbm
+imbalanced-learn
+
+# Visualization
+matplotlib
+seaborn
+
+# RAG Components
+langchain
+sentence-transformers
+faiss-cpu
+pytesseract
+Pillow
+python-dotenv
+tqdm
+groq
+opencv-python
